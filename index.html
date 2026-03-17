@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Maker's Market seller dashboard for managing listings, orders, inventory alerts, and customer messages.">
+
+    <title>Maker's Market Dashboard</title>
+
+    <link rel="stylesheet" href="dist/css/styles.css">
+
+</head>
+
+<body class="bg-gray-200 text-gray-700">
+
+    <div class="flex">
+
+        <aside class="bg-white border border-gray-300 p-6 w-64">
+
+            <h2 class="text-3xl font-medium mb-8">Maker's Market</h2>
+
+            <nav>
+
+                <a href="#" class="block px-4 py-3 bg-indigo-700 text-white rounded mb-3">
+                    Dashboard
+                </a>
+
+                <a href="#" class="block px-4 py-3 hover:bg-gray-200 rounded mb-3">
+                    Messages
+                </a>
+
+                <a href="#" class="block px-4 py-3 hover:bg-gray-200 rounded mb-3">
+                    My Listings
+                </a>
+
+                <a href="#" class="block px-4 py-3 hover:bg-gray-200 rounded mb-3">
+                    Orders & Delivery
+                </a>
+
+                <a href="#" class="block px-4 py-3 hover:bg-gray-200 rounded mb-3">
+                    Finances
+                </a>
+
+                <a href="#" class="block px-4 py-3 hover:bg-gray-200 rounded mb-3">
+                    Analytics
+                </a>
+
+                <a href="#" class="block px-4 py-3 hover:bg-gray-200 rounded mb-3">
+                    Settings
+                </a>
+
+                <a href="#" class="block px-4 py-3 hover:bg-gray-200 rounded mb-3">
+                    Help Centre
+                </a>
+
+                <a href="#" class="block px-4 py-3 hover:bg-gray-200 rounded">
+                    Sign Out
+                </a>
+
+            </nav>
+
+        </aside>
+        <main class="p-8">
+
+            <h1 class="text-3xl font-medium mb-1">
+                Welcome back, Clayton!
+            </h1>
+
+            <p class="mb-8">
+                You have <span class="text-red-600 font-medium">3</span> new messages.
+            </p>
+
+            <section class="mb-10">
+
+                <h2 class="text-lg font-medium mb-4">Quick Actions</h2>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                    <button
+                        class="bg-indigo-700 text-white px-4 py-3 rounded flex items-center gap-2 hover:bg-indigo-800">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-5 h-5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                        </svg>
+
+                        Add New Listing
+
+                    </button>
+
+
+                    <button
+                        class="bg-indigo-700 text-white px-4 py-3 rounded flex items-center gap-2 hover:bg-indigo-800">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-5 h-5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M13.5 21v-7.5a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349M3.75 21V9.349m0 0a3.001 3.001 0 0 0 3.75-.615A2.993 2.993 0 0 0 9.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 0 0 2.25 1.016c.896 0 1.7-.393 2.25-1.015a3.001 3.001 0 0 0 3.75.614m-16.5 0a3.004 3.004 0 0 1-.621-4.72l1.189-1.19A1.5 1.5 0 0 1 5.378 3h13.243a1.5 1.5 0 0 1 1.06.44l1.19 1.189a3 3 0 0 1-.621 4.72M6.75 18h3.75a.75.75 0 0 0 .75-.75V13.5a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v3.75c0 .414.336.75.75.75Z" />
+                        </svg>
+
+                        View Shop
+
+                    </button>
+
+
+                    <button
+                        class="bg-indigo-700 text-white px-4 py-3 rounded flex items-center gap-2 hover:bg-indigo-800">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-5 h-5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M2.25 13.5h3.86a2.25 2.25 0 0 1 2.012 1.244l.256.512a2.25 2.25 0 0 0 2.013 1.244h3.218a2.25 2.25 0 0 0 2.013-1.244l.256-.512a2.25 2.25 0 0 1 2.013-1.244h3.859m-19.5.338V18a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18v-4.162c0-.224-.034-.447-.1-.661L19.24 5.338a2.25 2.25 0 0 0-2.15-1.588H6.911a2.25 2.25 0 0 0-2.15 1.588L2.35 13.177a2.25 2.25 0 0 0-.1.661Z" />
+                        </svg>
+
+                        View Inbox
+
+                    </button>
+
+
+                    <button
+                        class="bg-indigo-700 text-white px-4 py-3 rounded flex items-center gap-2 hover:bg-indigo-800 ">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-5 h-5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z" />
+                        </svg>
+
+                        Go to Earnings
+
+                    </button>
+
+                </div>
+
+            </section>
+
+            <section class="mb-10">
+
+                <h2 class="text-lg font-medium mb-2">Overview</h2>
+
+                <p class="mb-6">
+                    Here's a quick glance at how your shop is doing today.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                    <div class="bg-white border border-gray-300 rounded p-4">
+                        <p class="text-sm mb-1">Sales This Month</p>
+                        <p class="text-2xl font-medium">$2,450 CAD</p>
+                        <p class="text-green-600 text-sm">+12% from last month</p>
+                    </div>
+
+                    <div class="bg-white border border-gray-300 rounded p-4">
+                        <p class="text-sm mb-1">Orders Pending</p>
+                        <p class="text-2xl font-medium text-yellow-600">4</p>
+                        <p class="text-sm">orders awaiting fulfilment</p>
+                    </div>
+
+                    <div class="bg-white border border-gray-300 rounded p-4">
+                        <p class="text-sm mb-1">Shipped Orders</p>
+                        <p class="text-2xl font-medium text-blue-600">8</p>
+                        <p class="text-sm">orders shipped</p>
+                    </div>
+
+                    <div class="bg-white border border-gray-300 rounded p-4">
+                        <p class="text-sm mb-1">Shop Visits Today</p>
+                        <p class="text-2xl font-medium">162</p>
+                        <p class="text-sm">visitors</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="mb-10">
+
+                <h2 class="text-lg font-medium mb-4">Low-Stock Alerts</h2>
+
+                <div class="bg-white border border-gray-300 rounded p-4">
+
+                    <ul>
+
+                        <li class="mb-2">
+                            Terracotta Planter - <span class="text-red-600 font-medium">only 2 left</span>
+                        </li>
+
+                        <li class="mb-2">
+                            Wheel-Thrown Trinket Bowl - <span class="text-red-600 font-medium">only 1 left</span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </section>
+
+            <section class="mb-10">
+
+                <h2 class="text-lg font-medium mb-4">Unread Messages</h2>
+
+                <div>
+
+                    <div class="bg-white border border-gray-300 rounded p-4 mb-4">
+
+                        <p class="font-medium mb-1">Subject: Glaze Food-Safety Question</p>
+                        <p class="text-sm mb-1">From: Dana Stone</p>
+                        <p class="text-sm mb-3">Date: May 9, 2025</p>
+
+                        <p class="mb-4">
+                            Hi Clayton, I purchased your Reactive Glaze Dinner Plate last month and was wondering if
+                            it’s certified food-safe for daily use. I want to make sure it won’t leach any chemicals
+                            when I eat off it.
+                        </p>
+
+                        <div class="flex gap-3">
+
+                            <button class="bg-indigo-700 hover:bg-indigo-800 text-white px-3 py-1 rounded text-sm">
+                                Reply
+                            </button>
+
+                            <button class="bg-gray-500 hover:bg-gray-600 text-white px-3 py-1 rounded text-sm">
+                                Mark as Read
+                            </button>
+
+                            <button class="bg-red-600 hover:bg-red-700 text-white px-3 py-1 rounded text-sm">
+                                Delete
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="bg-white border border-gray-300 rounded p-4 mb-4">
+
+                        <p class="font-medium mb-1">Subject: Custom Initials on Mugs</p>
+                        <p class="text-sm mb-1">From: Lee Parker</p>
+                        <p class="text-sm mb-3">Date: May 8, 2025</p>
+
+                        <p class="mb-4">
+                            Hello Clayton, I’d love to order four of your hand-glazed mugs with my initials “L.P.”
+                            stamped on the base. Is that something you can accommodate, and how much extra would it
+                            cost?
+                        </p>
+
+                        <div class="flex gap-3">
+
+                            <button class="bg-indigo-700 hover:bg-indigo-800 text-white px-3 py-1 rounded text-sm">
+                                Reply
+                            </button>
+
+                            <button class="bg-gray-500 hover:bg-gray-600 text-white px-3 py-1 rounded text-sm">
+                                Mark as Read
+                            </button>
+
+                            <button class="bg-red-600 hover:bg-red-700 text-white px-3 py-1 rounded text-sm">
+                                Delete
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="bg-white border border-gray-300 rounded p-4 mb-4">
+
+                        <p class="font-medium mb-1">Subject: Shipping Timeline for Order #1021</p>
+                        <p class="text-sm mb-1">From: Morgan Lee</p>
+                        <p class="text-sm mb-3">Date: May 7, 2025</p>
+
+                        <p class="mb-4">
+                            Good morning Clayton, I’m excited to receive the three mug I ordered (Order #1021). Could
+                            you let me know when you expect it to ship? I need it for my girlfriend's birthday next
+                            Friday.
+                        </p>
+
+                        <div class="flex gap-3">
+
+                            <button class="bg-indigo-700 hover:bg-indigo-800 text-white px-3 py-1 rounded text-sm">
+                                Reply
+                            </button>
+
+                            <button class="bg-gray-500 hover:bg-gray-600 text-white px-3 py-1 rounded text-sm">
+                                Mark as Read
+                            </button>
+
+                            <button class="bg-red-600 hover:bg-red-700 text-white px-3 py-1 rounded text-sm">
+                                Delete
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="mb-10">
+
+                <h2 class="text-lg font-medium mb-4">Recent Orders</h2>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+                    <div class="bg-white border border-gray-300 rounded p-4">
+                        <p class="font-medium mb-2">Order #1023</p>
+                        <p class="text-sm mb-1">4 × Porcelain Serving Bowls</p>
+                        <p class="text-yellow-600 text-sm">Status: Processing</p>
+                    </div>
+
+                    <div class="bg-white border border-gray-300 rounded p-4">
+                        <p class="font-medium mb-2">Order #1022</p>
+                        <p class="text-sm mb-1">1 × Hand-glazed Teapot</p>
+                        <p class="text-blue-600 text-sm">Status: Shipped</p>
+                    </div>
+
+                    <div class="bg-white border border-gray-300 rounded p-4">
+                        <p class="font-medium mb-2">Order #1021</p>
+                        <p class="text-sm mb-1">2 × Handcrafted Ceramic Mug</p>
+                        <p class="text-green-600 text-sm">Status: Delivered</p>
+                    </div>
+
+                </div>
+
+                <p class="mt-4">
+                    <a href="#" class="text-indigo-700 hover:underline">View All Orders</a>
+                </p>
+
+            </section>
+
+
+            <section class="mb-10">
+
+                <h2 class="text-lg font-medium mb-4">Top Selling Items</h2>
+
+                <div class="bg-white border border-gray-300 rounded p-4">
+
+                    <ul>
+
+                        <li class="mb-2">
+                            Handcrafted Ceramic Mug – <span class="text-green-600">35 units sold</span>
+                        </li>
+
+                        <li class="mb-2">
+                            Reactive Glaze Dinner Plate – <span class="text-green-600">27 units sold</span>
+                        </li>
+
+                        <li class="mb-2">
+                            Knitted Scarf – <span class="text-green-600">19 units sold</span>
+                        </li>
+
+                    </ul>
+
+                    <p class="mt-4">
+                        <a href="#" class="text-indigo-700 hover:underline">
+                            View All Listings
+                        </a>
+                    </p>
+
+                </div>
+
+            </section>
+        </main>
+
+
+    </div>
+
+</body>
+
+</html>
